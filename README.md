@@ -80,8 +80,3 @@ Electric-Vehicle-Analytics-Dashboard/
 ```
 
 ---
-
-## 👤 Author
-
-**Muhamad Haziq Iqmal bin Mohd Izani** (group project, Group 4)<br>
-Universiti Teknologi MARA (UiTM)
